@@ -1,0 +1,20 @@
+{
+  "name": "safesdk",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@safe-global/api-kit": "^4.2.0",
+    "@safe-global/protocol-kit": "^7.2.0",
+    "@safe-global/types-kit": "^3.1.0",
+    "dotenv": "^17.4.2",
+    "ethers": "^6.17.0"
+  }
+}
